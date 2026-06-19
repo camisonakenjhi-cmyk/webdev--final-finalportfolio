@@ -1,0 +1,311 @@
+```css
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* PROGRESS BAR */
+
+#progress-bar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:0%;
+    height:5px;
+    background:#00aaff;
+    z-index:9999;
+}
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:28px;
+    color:white;
+}
+
+.logo span{
+    color:#00aaff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#00aaff;
+    border-bottom:2px solid #00aaff;
+    padding-bottom:5px;
+}
+
+/* HERO SECTION */
+
+.main{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 10%;
+    gap:50px;
+}
+
+.main-text{
+    width:50%;
+}
+
+.main-text h3{
+    font-size:24px;
+}
+
+.main-text h1{
+    font-size:55px;
+    color:#00aaff;
+    margin:10px 0;
+}
+
+.main-text h2{
+    margin:15px 0;
+    color:white;
+    min-height:40px;
+}
+
+.info{
+    margin-top:20px;
+    line-height:1.8;
+    color:#c9d1d9;
+}
+
+button{
+    margin-top:25px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#00aaff;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px #00aaff;
+}
+
+/* PROFILE IMAGE */
+
+.profile-image img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #00aaff;
+    box-shadow:0 0 35px #00aaff;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* SECTIONS */
+
+section{
+    padding:100px 10%;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:50px;
+    color:#00aaff;
+    font-size:40px;
+}
+
+/* CARDS */
+
+.cards,
+.hobby-container,
+.contact-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card,
+.about-card,
+.hobby-card,
+.contact-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.card:hover,
+.about-card:hover,
+.hobby-card:hover,
+.contact-card:hover{
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 0 30px rgba(0,170,255,.7);
+}
+
+.card{
+    width:220px;
+    text-align:center;
+    font-size:22px;
+}
+
+.about-card{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+}
+
+.hobby-card,
+.contact-card{
+    width:300px;
+}
+
+.hobby-card h2,
+.contact-card h3{
+    color:#00aaff;
+    margin-bottom:10px;
+}
+
+.contact-card p,
+.hobby-card p{
+    color:#c9d1d9;
+}
+
+.contact-card a{
+    color:#00aaff;
+    text-decoration:none;
+}
+
+.contact-card a:hover{
+    text-decoration:underline;
+}
+
+/* FOOTER */
+
+.contact-footer{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.copyright{
+    margin-top:40px;
+    color:#999;
+    font-size:14px;
+}
+
+/* BACK TO TOP BUTTON */
+
+#topBtn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    display:none;
+    font-size:20px;
+    z-index:999;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#161b22;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00aaff;
+    border-radius:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .main{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .main-text{
+        width:100%;
+    }
+
+    .main-text h1{
+        font-size:40px;
+    }
+
+    .profile-image img{
+        width:250px;
+        height:250px;
+    }
+
+    nav ul{
+        display:none;
+    }
+
+    .card,
+    .hobby-card,
+    .contact-card{
+        width:100%;
+    }
+}
+```
